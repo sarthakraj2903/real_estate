@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="[BUSINESS NAME] Real Estate - Your trusted partner in finding the perfect home. Expert real estate services including buying, selling, and property management.">
+    <meta name="keywords" content="real estate, homes for sale, property listings, real estate agent, home buying, home selling, [INSERT CITY], [INSERT STATE]">
+    <meta name="author" content="[BUSINESS NAME]">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="[INSERT WEBSITE URL]">
+    <meta property="og:title" content="[BUSINESS NAME] Real Estate | Your Dream Home Awaits">
+    <meta property="og:description" content="Your trusted partner in finding the perfect home. Expert real estate services including buying, selling, and property management.">
+    <meta property="og:image" content="[INSERT WEBSITE URL]/images/og-image.jpg">
+    <meta property="og:image:alt" content="[BUSINESS NAME] Real Estate">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="[BUSINESS NAME] Real Estate">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="[INSERT WEBSITE URL]">
+    <meta name="twitter:title" content="[BUSINESS NAME] Real Estate | Your Dream Home Awaits">
+    <meta name="twitter:description" content="Your trusted partner in finding the perfect home. Expert real estate services including buying, selling, and property management.">
+    <meta name="twitter:image" content="[INSERT WEBSITE URL]/images/og-image.jpg">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="[INSERT WEBSITE URL]">
+    
+    <title>[BUSINESS NAME] Real Estate | Your Dream Home Awaits</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Skip Link for Accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#home" class="nav__logo">
+                <span class="logo-icon">🏠</span>
+                <span class="logo-text">[BUSINESS NAME] <span class="logo-accent">Real Estate</span></span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active">Home</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">About</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#services" class="nav__link">Services</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#listings" class="nav__link">Listings</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#testimonials" class="nav__link">Testimonials</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#service-areas" class="nav__link">Areas</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <button class="nav__close" id="nav-close" aria-label="Close menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="nav__actions">
+                <a href="#contact" class="btn btn--primary nav__cta">Schedule Consultation</a>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Open menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="hero__overlay"></div>
+            <div class="hero__content container">
+                <span class="hero__business-name">[INSERT BUSINESS NAME]</span>
+                <h1 class="hero__title">[INSERT TAGLINE]</h1>
+                <div class="hero__search">
+                    <form class="search-form" id="property-search">
+                        <div class="search-form__input-wrapper">
+                            <svg class="search-form__icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            <input type="text" class="search-form__input" placeholder="Enter address, city, or zip code..." aria-label="Search properties">
+                        </div>
+                        <button type="submit" class="btn btn--primary search-form__btn">Search Properties</button>
+                    </form>
+                </div>
+                <div class="hero__buttons">
+                    <a href="#listings" class="btn btn--primary btn--large">View Listings</a>
+                    <a href="#contact" class="btn btn--outline btn--large">Contact Us</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Who We Are</span>
+                    <h2 class="section__title">About [BUSINESS NAME]</h2>
+                </div>
+                <div class="about__grid">
+                    <div class="about__image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&h=800&fit=crop" 
+                             alt="Real Estate Professional" 
+                             class="about__image"
+                             loading="lazy">
+                    </div>
+                    <div class="about__content">
+                        <h3 class="about__heading">Meet Your Real Estate Expert</h3>
+                        <p class="about__text">[INSERT BIO/ABOUT TEXT]</p>
+                        <p class="about__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+                        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+                    </div>
+                </div>
+                
+                <!-- Stats Cards -->
+                <div class="about__stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <span class="stat-card__number">[XX]+</span>
+                        <span class="stat-card__label">Years of Experience</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                        </div>
+                        <span class="stat-card__number">[XXX]+</span>
+                        <span class="stat-card__label">Properties Sold</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                        </div>
+                        <span class="stat-card__number">[XXX]+</span>
+                        <span class="stat-card__label">Happy Clients</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        </div>
+                        <span class="stat-card__number">[XX]+</span>
+                        <span class="stat-card__label">Service Areas</span>
+                    </div>
+                </div>
+
+                <!-- Mission Statement -->
+                <div class="about__mission">
+                    <div class="about__mission-content">
+                        <h3 class="about__mission-title">Our Mission</h3>
+                        <p class="about__mission-text">[INSERT MISSION STATEMENT OR UNIQUE VALUE PROPOSITION - Describe what sets your business apart and your commitment to clients]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services section" id="services">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">What We Offer</span>
+                    <h2 class="section__title">Our Professional Services</h2>
+                    <p class="section__description">[INSERT SERVICES DESCRIPTION - e.g., Comprehensive real estate solutions tailored to your unique needs]</p>
+                </div>
+                <div class="services__grid">
+                    <!-- Service 1: Home Buying -->
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                        </div>
+                        <h3 class="service-card__title">Home Buying</h3>
+                        <p class="service-card__description">[INSERT DESCRIPTION - e.g., Find your perfect property with personalized search assistance and expert negotiation]</p>
+                        <a href="#contact" class="service-card__link">Learn More →</a>
+                    </article>
+                    <!-- Service 2: Home Selling -->
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 12 15 16 10"></polyline></svg>
+                        </div>
+                        <h3 class="service-card__title">Home Selling</h3>
+                        <p class="service-card__description">[INSERT DESCRIPTION - e.g., Maximize your property's value with professional staging and strategic marketing]</p>
+                        <a href="#contact" class="service-card__link">Learn More →</a>
+                    </article>
+                    <!-- Service 3: Property Management -->
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+                        </div>
+                        <h3 class="service-card__title">Property Management</h3>
+                        <p class="service-card__description">[INSERT DESCRIPTION - e.g., Hassle-free property management services for landlords and investors]</p>
+                        <a href="#contact" class="service-card__link">Learn More →</a>
+                    </article>
+                    <!-- Service 4: Investment Properties -->
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        </div>
+                        <h3 class="service-card__title">Investment Properties</h3>
+                        <p class="service-card__description">[INSERT DESCRIPTION - e.g., Build wealth through strategic real estate investments with expert guidance]</p>
+                        <a href="#contact" class="service-card__link">Learn More →</a>
+                    </article>
+                    <!-- Service 5: First-Time Buyers -->
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                        <h3 class="service-card__title">First-Time Buyers</h3>
+                        <p class="service-card__description">[INSERT DESCRIPTION - e.g., Specialized guidance for first-time homebuyers navigating the market]</p>
+                        <a href="#contact" class="service-card__link">Learn More →</a>
+                    </article>
+                    <!-- Service 6: Relocation Services -->
+                    <article class="service-card">
+                        <div class="service-card__icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <h3 class="service-card__title">Relocation Services</h3>
+                        <p class="service-card__description">[INSERT DESCRIPTION - e.g., Seamless relocation assistance for families and professionals moving to the area]</p>
+                        <a href="#contact" class="service-card__link">Learn More →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Listings Section -->
+        <section class="listings section" id="listings">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Featured Properties</span>
+                    <h2 class="section__title">Current Listings</h2>
+                    <p class="section__description">Explore our handpicked selection of exceptional properties</p>
+                </div>
+                
+                <!-- Carousel Navigation -->
+                <div class="listings__carousel-wrapper">
+                    <button class="listings__nav listings__nav--prev" id="listings-prev" aria-label="Previous listings">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    
+                    <div class="listings__carousel" id="listings-carousel">
+                        <div class="listings__grid">
+                            <!-- Property 1 -->
+                            <article class="listing-card">
+                                <div class="listing-card__image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&h=400&fit=crop" 
+                                         alt="Modern Family Home" 
+                                         class="listing-card__image"
+                                         loading="lazy">
+                                    <span class="listing-card__badge">For Sale</span>
+                                    <button class="listing-card__favorite" aria-label="Add to favorites">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                                <div class="listing-card__content">
+                                    <div class="listing-card__price">$750,000</div>
+                                    <h3 class="listing-card__title">Modern Family Home</h3>
+                                    <p class="listing-card__address">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        123 Oak Street, Downtown
+                                    </p>
+                                    <div class="listing-card__features">
+                                        <span class="listing-card__feature">4 Beds</span>
+                                        <span class="listing-card__feature">3 Baths</span>
+                                        <span class="listing-card__feature">2,500 sqft</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Property 2 -->
+                            <article class="listing-card">
+                                <div class="listing-card__image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&h=400&fit=crop" 
+                                         alt="Luxury Estate" 
+                                         class="listing-card__image"
+                                         loading="lazy">
+                                    <span class="listing-card__badge listing-card__badge--featured">Featured</span>
+                                    <button class="listing-card__favorite" aria-label="Add to favorites">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                                <div class="listing-card__content">
+                                    <div class="listing-card__price">$1,250,000</div>
+                                    <h3 class="listing-card__title">Luxury Estate</h3>
+                                    <p class="listing-card__address">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        456 Maple Avenue, Hillside
+                                    </p>
+                                    <div class="listing-card__features">
+                                        <span class="listing-card__feature">5 Beds</span>
+                                        <span class="listing-card__feature">4 Baths</span>
+                                        <span class="listing-card__feature">4,200 sqft</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Property 3 -->
+                            <article class="listing-card">
+                                <div class="listing-card__image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&h=400&fit=crop" 
+                                         alt="Cozy Starter Home" 
+                                         class="listing-card__image"
+                                         loading="lazy">
+                                    <span class="listing-card__badge">For Sale</span>
+                                    <button class="listing-card__favorite" aria-label="Add to favorites">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                                <div class="listing-card__content">
+                                    <div class="listing-card__price">$425,000</div>
+                                    <h3 class="listing-card__title">Cozy Starter Home</h3>
+                                    <p class="listing-card__address">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        789 Pine Road, Westside
+                                    </p>
+                                    <div class="listing-card__features">
+                                        <span class="listing-card__feature">3 Beds</span>
+                                        <span class="listing-card__feature">2 Baths</span>
+                                        <span class="listing-card__feature">1,800 sqft</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Property 4 -->
+                            <article class="listing-card">
+                                <div class="listing-card__image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?w=600&h=400&fit=crop" 
+                                         alt="Waterfront Villa" 
+                                         class="listing-card__image"
+                                         loading="lazy">
+                                    <span class="listing-card__badge listing-card__badge--featured">Featured</span>
+                                    <button class="listing-card__favorite" aria-label="Add to favorites">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                                <div class="listing-card__content">
+                                    <div class="listing-card__price">$2,100,000</div>
+                                    <h3 class="listing-card__title">Waterfront Villa</h3>
+                                    <p class="listing-card__address">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        321 Lakeview Drive, Marina
+                                    </p>
+                                    <div class="listing-card__features">
+                                        <span class="listing-card__feature">6 Beds</span>
+                                        <span class="listing-card__feature">5 Baths</span>
+                                        <span class="listing-card__feature">5,800 sqft</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Property 5 -->
+                            <article class="listing-card">
+                                <div class="listing-card__image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&h=400&fit=crop" 
+                                         alt="Contemporary Townhouse" 
+                                         class="listing-card__image"
+                                         loading="lazy">
+                                    <span class="listing-card__badge">New Listing</span>
+                                    <button class="listing-card__favorite" aria-label="Add to favorites">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                                <div class="listing-card__content">
+                                    <div class="listing-card__price">$575,000</div>
+                                    <h3 class="listing-card__title">Contemporary Townhouse</h3>
+                                    <p class="listing-card__address">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        555 Urban Street, Midtown
+                                    </p>
+                                    <div class="listing-card__features">
+                                        <span class="listing-card__feature">3 Beds</span>
+                                        <span class="listing-card__feature">2.5 Baths</span>
+                                        <span class="listing-card__feature">2,100 sqft</span>
+                                    </div>
+                                </div>
+                            </article>
+                            
+                            <!-- Property 6 -->
+                            <article class="listing-card">
+                                <div class="listing-card__image-wrapper">
+                                    <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&h=400&fit=crop" 
+                                         alt="Charming Bungalow" 
+                                         class="listing-card__image"
+                                         loading="lazy">
+                                    <span class="listing-card__badge listing-card__badge--pending">Pending</span>
+                                    <button class="listing-card__favorite" aria-label="Add to favorites">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                                    </button>
+                                </div>
+                                <div class="listing-card__content">
+                                    <div class="listing-card__price">$389,000</div>
+                                    <h3 class="listing-card__title">Charming Bungalow</h3>
+                                    <p class="listing-card__address">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                        892 Garden Lane, Northside
+                                    </p>
+                                    <div class="listing-card__features">
+                                        <span class="listing-card__feature">2 Beds</span>
+                                        <span class="listing-card__feature">1 Bath</span>
+                                        <span class="listing-card__feature">1,200 sqft</span>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    
+                    <button class="listings__nav listings__nav--next" id="listings-next" aria-label="Next listings">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+                
+                <!-- Carousel Dots -->
+                <div class="listings__dots" id="listings-dots"></div>
+                
+                <div class="listings__cta">
+                    <a href="#contact" class="btn btn--primary btn--large">View All Listings</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials section" id="testimonials">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Client Stories</span>
+                    <h2 class="section__title">What Our Clients Say</h2>
+                    <p class="section__description">Real experiences from satisfied homeowners</p>
+                </div>
+                
+                <div class="testimonials__carousel-wrapper">
+                    <button class="testimonials__nav testimonials__nav--prev" id="testimonials-prev" aria-label="Previous testimonial">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    
+                    <div class="testimonials__carousel" id="testimonials-carousel">
+                        <!-- Testimonial 1 -->
+                        <article class="testimonial-card active">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "[INSERT TESTIMONIAL 1 - e.g., Working with this team was an absolute pleasure. They found us our dream home in just three weeks and negotiated a fantastic price. Their knowledge of the local market is unmatched!]"
+                                </blockquote>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar-wrapper">
+                                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop" 
+                                             alt="[Client Name]" 
+                                             class="testimonial-card__avatar"
+                                             loading="lazy">
+                                    </div>
+                                    <div class="testimonial-card__info">
+                                        <span class="testimonial-card__name">[Client Name 1]</span>
+                                        <span class="testimonial-card__role">[Client Type - e.g., First-time Buyer]</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Testimonial 2 -->
+                        <article class="testimonial-card">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "[INSERT TESTIMONIAL 2 - e.g., We sold our home for 20% above asking price! The marketing strategy was phenomenal and we had multiple offers within days. Couldn't be happier with the results.]"
+                                </blockquote>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar-wrapper">
+                                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop" 
+                                             alt="[Client Name]" 
+                                             class="testimonial-card__avatar"
+                                             loading="lazy">
+                                    </div>
+                                    <div class="testimonial-card__info">
+                                        <span class="testimonial-card__name">[Client Name 2]</span>
+                                        <span class="testimonial-card__role">[Client Type - e.g., Home Seller]</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Testimonial 3 -->
+                        <article class="testimonial-card">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "[INSERT TESTIMONIAL 3 - e.g., Professional, responsive, and genuinely caring. They guided us through every step of the buying process and made us feel confident in our investment decisions.]"
+                                </blockquote>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar-wrapper">
+                                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop" 
+                                             alt="[Client Name]" 
+                                             class="testimonial-card__avatar"
+                                             loading="lazy">
+                                    </div>
+                                    <div class="testimonial-card__info">
+                                        <span class="testimonial-card__name">[Client Name 3]</span>
+                                        <span class="testimonial-card__role">[Client Type - e.g., Property Investor]</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                        
+                        <!-- Testimonial 4 -->
+                        <article class="testimonial-card">
+                            <div class="testimonial-card__content">
+                                <div class="testimonial-card__rating">
+                                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                </div>
+                                <blockquote class="testimonial-card__quote">
+                                    "[INSERT TESTIMONIAL 4 - e.g., After relocating from out of state, I was nervous about finding a home remotely. They made the entire process seamless with virtual tours and constant communication. Truly exceptional service!]"
+                                </blockquote>
+                                <div class="testimonial-card__author">
+                                    <div class="testimonial-card__avatar-wrapper">
+                                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop" 
+                                             alt="[Client Name]" 
+                                             class="testimonial-card__avatar"
+                                             loading="lazy">
+                                    </div>
+                                    <div class="testimonial-card__info">
+                                        <span class="testimonial-card__name">[Client Name 4]</span>
+                                        <span class="testimonial-card__role">[Client Type - e.g., Relocation Client]</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <button class="testimonials__nav testimonials__nav--next" id="testimonials-next" aria-label="Next testimonial">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+                
+                <!-- Carousel Dots -->
+                <div class="testimonials__dots" id="testimonials-dots"></div>
+            </div>
+        </section>
+
+        <!-- Service Areas Section -->
+        <section class="service-areas section" id="service-areas">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Where We Serve</span>
+                    <h2 class="section__title">Our Service Areas</h2>
+                    <p class="section__description">[INSERT DESCRIPTION - e.g., Proudly serving families and investors across the greater metropolitan area with deep local market expertise]</p>
+                </div>
+                
+                <div class="service-areas__content">
+                    <div class="service-areas__map">
+                        <!-- Map Placeholder - Replace with actual map or graphic -->
+                        <div class="service-areas__map-placeholder">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <p>Interactive Map Coming Soon</p>
+                            <span>Or insert your custom map image here</span>
+                        </div>
+                    </div>
+                    
+                    <div class="service-areas__info">
+                        <h3 class="service-areas__heading">Communities We Serve</h3>
+                        <p class="service-areas__text">[INSERT LOCAL EXPERTISE DESCRIPTION - e.g., With over 15 years of experience in the local real estate market, we have developed deep connections and insights into each neighborhood we serve. From urban condos to suburban estates, we know every corner of our service areas.]</p>
+                        
+                        <div class="service-areas__grid">
+                            <!-- Area 1 -->
+                            <div class="area-card">
+                                <div class="area-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="area-card__name">[City/Area 1]</span>
+                            </div>
+                            <!-- Area 2 -->
+                            <div class="area-card">
+                                <div class="area-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="area-card__name">[City/Area 2]</span>
+                            </div>
+                            <!-- Area 3 -->
+                            <div class="area-card">
+                                <div class="area-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="area-card__name">[City/Area 3]</span>
+                            </div>
+                            <!-- Area 4 -->
+                            <div class="area-card">
+                                <div class="area-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="area-card__name">[City/Area 4]</span>
+                            </div>
+                            <!-- Area 5 -->
+                            <div class="area-card">
+                                <div class="area-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="area-card__name">[City/Area 5]</span>
+                            </div>
+                            <!-- Area 6 -->
+                            <div class="area-card">
+                                <div class="area-card__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <span class="area-card__name">[City/Area 6]</span>
+                            </div>
+                        </div>
+                        
+                        <p class="service-areas__note">Don't see your area? <a href="#contact">Contact us</a> - we may still be able to help!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <div class="section__header">
+                    <span class="section__subtitle">Get in Touch</span>
+                    <h2 class="section__title">Contact Us</h2>
+                    <p class="section__description">Ready to start your real estate journey? Reach out today for a free consultation.</p>
+                </div>
+                
+                <div class="contact__grid">
+                    <!-- Contact Form (Left Column) -->
+                    <div class="contact__form-wrapper">
+                        <h3 class="contact__form-title">Send Us a Message</h3>
+                        <form class="contact__form" id="contact-form">
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="name" class="form__label">Full Name <span class="required">*</span></label>
+                                    <input type="text" id="name" name="name" class="form__input" placeholder="John Smith" required>
+                                </div>
+                                <div class="form__group">
+                                    <label for="email" class="form__label">Email Address <span class="required">*</span></label>
+                                    <input type="email" id="email" name="email" class="form__input" placeholder="john@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form__row">
+                                <div class="form__group">
+                                    <label for="phone" class="form__label">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" class="form__input" placeholder="(555) 123-4567">
+                                </div>
+                                <div class="form__group">
+                                    <label for="property-type" class="form__label">Property Type</label>
+                                    <select id="property-type" name="property-type" class="form__select">
+                                        <option value="">Select property type</option>
+                                        <option value="single-family">Single Family Home</option>
+                                        <option value="condo">Condo/Townhouse</option>
+                                        <option value="multi-family">Multi-Family</option>
+                                        <option value="land">Land/Lot</option>
+                                        <option value="commercial">Commercial</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form__group">
+                                <label for="service" class="form__label">I'm Interested In <span class="required">*</span></label>
+                                <select id="service" name="service" class="form__select" required>
+                                    <option value="">Select a service</option>
+                                    <option value="buying">Buying a Home</option>
+                                    <option value="selling">Selling a Property</option>
+                                    <option value="both">Both Buying & Selling</option>
+                                    <option value="investment">Investment Properties</option>
+                                    <option value="rental">Rental Properties</option>
+                                    <option value="consultation">Free Consultation</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form__group">
+                                <label for="message" class="form__label">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" class="form__textarea" rows="5" placeholder="Tell us about your real estate needs..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--large btn--full">Send Message</button>
+                            <p class="form__privacy">By submitting this form, you agree to our <a href="#">Privacy Policy</a>.</p>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info (Right Column) -->
+                    <div class="contact__info">
+                        <h3 class="contact__info-title">Contact Information</h3>
+                        <p class="contact__info-text">Have questions? We're here to help! Reach out through any of the methods below.</p>
+                        
+                        <div class="contact__details">
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Phone</span>
+                                    <a href="tel:[INSERT PHONE]" class="contact__value">[INSERT PHONE]</a>
+                                </div>
+                            </div>
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Email</span>
+                                    <a href="mailto:[INSERT EMAIL]" class="contact__value">[INSERT EMAIL]</a>
+                                </div>
+                            </div>
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Office Address</span>
+                                    <span class="contact__value">[INSERT ADDRESS LINE 1]<br>[INSERT CITY, STATE ZIP]</span>
+                                </div>
+                            </div>
+                            <div class="contact__item">
+                                <div class="contact__icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                                </div>
+                                <div class="contact__text">
+                                    <span class="contact__label">Business Hours</span>
+                                    <span class="contact__value">[INSERT HOURS - e.g., Mon-Fri: 9AM-6PM]<br>[INSERT HOURS - e.g., Sat: 10AM-4PM]<br>[INSERT HOURS - e.g., Sun: By Appointment]</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media Links -->
+                        <div class="contact__social-wrapper">
+                            <h4 class="contact__social-title">Follow Us</h4>
+                            <div class="contact__social">
+                                <a href="[INSERT FACEBOOK URL]" class="contact__social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                                </a>
+                                <a href="[INSERT INSTAGRAM URL]" class="contact__social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                                </a>
+                                <a href="[INSERT LINKEDIN URL]" class="contact__social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                                </a>
+                                <a href="[INSERT TWITTER/X URL]" class="contact__social-link" aria-label="Twitter/X" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                                </a>
+                                <a href="[INSERT YOUTUBE URL]" class="contact__social-link" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"></path></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Google Map Embed -->
+                <div class="contact__map">
+                    <h3 class="contact__map-title">Find Us</h3>
+                    <div class="contact__map-wrapper">
+                        <!-- Replace the src with your actual Google Maps embed URL -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095919355!2d-74.00425878428698!3d40.74076794379132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sGoogle!5e0!3m2!1sen!2sus!4v1234567890" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Office Location Map">
+                        </iframe>
+                        <p class="contact__map-note">📍 [INSERT ADDRESS] - <a href="https://maps.google.com/?q=[INSERT ADDRESS]" target="_blank" rel="noopener noreferrer">Get Directions</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Column 1: About -->
+                <div class="footer__about">
+                    <a href="#home" class="footer__logo">
+                        <span class="logo-icon">🏠</span>
+                        <span class="logo-text">[BUSINESS NAME] <span class="logo-accent">Real Estate</span></span>
+                    </a>
+                    <p class="footer__tagline">[INSERT BRIEF DESCRIPTION - e.g., Your trusted partner in finding the perfect home. We're dedicated to making your real estate dreams a reality with personalized service and expert guidance.]</p>
+                    <div class="footer__social">
+                        <a href="[INSERT FACEBOOK URL]" class="footer__social-link" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                        </a>
+                        <a href="[INSERT INSTAGRAM URL]" class="footer__social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                        </a>
+                        <a href="[INSERT LINKEDIN URL]" class="footer__social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                        </a>
+                        <a href="[INSERT TWITTER/X URL]" class="footer__social-link" aria-label="Twitter/X" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Column 2: Quick Links -->
+                <div class="footer__links">
+                    <h4 class="footer__title">Quick Links</h4>
+                    <ul class="footer__list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#listings">Featured Listings</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#service-areas">Service Areas</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Column 3: Contact Info -->
+                <div class="footer__contact">
+                    <h4 class="footer__title">Contact Info</h4>
+                    <ul class="footer__contact-list">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <span>[INSERT ADDRESS LINE 1]<br>[INSERT CITY, STATE ZIP]</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <a href="tel:[INSERT PHONE]">[INSERT PHONE]</a>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <a href="mailto:[INSERT EMAIL]">[INSERT EMAIL]</a>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            <span>[INSERT BUSINESS HOURS]</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2025 [BUSINESS NAME]. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Accessibility</a>
+                </div>
+                <p class="footer__credit">Designed with ❤️ for [BUSINESS NAME]</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
